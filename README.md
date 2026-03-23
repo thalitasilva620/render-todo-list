@@ -25,9 +25,9 @@ Praticar e demonstrar habilidades essenciais do desenvolvimento front-end, inclu
 
 ## ✨ Funcionalidades
 
-- [x] Adicionar novas tarefas à lista
-- [x] Marcar tarefas como concluídas
-- [x] Remover tarefas individualmente
+- [ ] Adicionar novas tarefas à lista
+- [ ] Marcar tarefas como concluídas
+- [ ] Remover tarefas individualmente
 - [ ] Filtrar tarefas por status (todas / pendentes / concluídas)
 - [ ] Persistência de dados com `localStorage`
 - [ ] Edição inline de tarefas
